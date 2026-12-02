@@ -8,9 +8,11 @@ spelinfo = {
         },
         'inventaris': {
             'wapen': 'zwaard',
-            'goud': 50
+            'goud': 50,
+            'bepantsering': "schild"
         }
     },
+    'hacker': False,
     'speler2': {
         'naam': 'Bob',
         'positie': {
@@ -20,6 +22,13 @@ spelinfo = {
         'inventaris': {
             'wapen': 'boog',
             'goud': 9999999999
-        }
+        },
+        'hacker': True
     }
 }
+print(f"{spelinfo['speler2']['naam']}")
+print(f"{spelinfo['speler1']['positie']}")
+print(f"{spelinfo['speler2']['inventaris']['wapen']}")
+spelinfo['speler2']["inventaris"]["goud"]=0
+spelinfo["speler1"]["hacker"]=False
+print(spelinfo)

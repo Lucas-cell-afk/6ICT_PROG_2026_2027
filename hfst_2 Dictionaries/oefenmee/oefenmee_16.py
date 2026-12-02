@@ -15,3 +15,7 @@ landen_feiten = {
         'taal': 'Duits',
     }
 }
+
+for land, hoofstad in landen_feiten.items():
+    if "hoofdstad" in hoofstad:
+        print(f"{land} heeft de hoofstad {hoofstad['hoofdstad']}")
